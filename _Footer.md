@@ -1,0 +1,1 @@
+![A drawn W with a green checkmark in the W.](https://github.com/toon-van-berkel/toons-wcag-tester/blob/main/assets/wcag-tester-wide.svg)
